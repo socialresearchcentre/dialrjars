@@ -1,3 +1,13 @@
+# dialrjars 9.0.45
+
+* Update libphonenumber jar to version 9.0.45
+
+* Update carrier jar to version 2.45
+
+* Update geocoder jar to version 3.45
+
+* Update prefixmapper jar to version 3.45
+
 # dialrjars 9.0.43
 
 * Update libphonenumber jar to version 9.0.43
